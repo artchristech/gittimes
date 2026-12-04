@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-03T04:37:12.147Z",
+  "syncedAt": "2026-12-04T05:43:57.955Z",
   "source": "openrouter",
   "stats": {
     "total": 12,
     "matched": 12,
     "missed": 0,
-    "catalog": 445,
+    "catalog": 444,
     "bannerSlots": 7
   },
   "models": [
@@ -269,10 +269,10 @@
       "openrouterId": "deepseek/deepseek-v4-pro-0813",
       "label": "DeepSeek V4 Pro 0813",
       "provider": "DeepSeek",
-      "input": 0.24750000000000003,
+      "input": 0.2877,
       "output": 4.4,
       "context_length": 1048576,
-      "cache_read_price": 0.25,
+      "cache_read_price": 0.29,
       "max_completion_tokens": 393216,
       "modality": "text->text",
       "input_modalities": [
@@ -522,7 +522,7 @@
       "label": "DeepSeek V4 Pro 0813",
       "openrouterId": "deepseek/deepseek-v4-pro-0813",
       "provider": "DeepSeek",
-      "input": 0.24750000000000003,
+      "input": 0.2877,
       "output": 4.4,
       "context_length": 1048576,
       "created": 1786549364,
@@ -4833,6 +4833,33 @@
       "hugging_face_id": null
     },
     {
+      "id": "sakana/sakana-namazu",
+      "name": "Sakana: Sakana Namazu",
+      "context_length": 262144,
+      "input": 1.9,
+      "output": 6,
+      "cache_read_price": 0.3,
+      "max_completion_tokens": 65536,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "reasoning",
+        "reasoning_effort",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "web_search_options"
+      ],
+      "created": 1786410129,
+      "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts.",
+      "hugging_face_id": null
+    },
+    {
       "id": "openai/gpt-5.6-terra-pro:batch",
       "name": "OpenAI: GPT-5.6 Terra Pro (batch)",
       "context_length": 1050000,
@@ -5978,9 +6005,9 @@
       "id": "~deepseek/deepseek-pro-latest",
       "name": "DeepSeek: DeepSeek Pro Latest",
       "context_length": 1048576,
-      "input": 0.24750000000000003,
+      "input": 0.2877,
       "output": 4.4,
-      "cache_read_price": 0.25,
+      "cache_read_price": 0.29,
       "max_completion_tokens": 393216,
       "modality": "text->text",
       "input_modalities": [
@@ -6016,9 +6043,9 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "context_length": 1048576,
-      "input": 0.24750000000000003,
+      "input": 0.2877,
       "output": 4.4,
-      "cache_read_price": 0.25,
+      "cache_read_price": 0.29,
       "max_completion_tokens": 393216,
       "modality": "text->text",
       "input_modalities": [
@@ -6341,7 +6368,7 @@
       "context_length": 1048576,
       "input": 1.2,
       "output": 4,
-      "cache_read_price": 0.09999999999999999,
+      "cache_read_price": 0.22,
       "max_completion_tokens": 131072,
       "modality": "text+image+video->text",
       "input_modalities": [
@@ -6373,33 +6400,6 @@
       ],
       "created": 1787151053,
       "description": "This model always redirects to the latest GLM model from Z.ai.",
-      "hugging_face_id": null
-    },
-    {
-      "id": "sakana/sakana-namazu",
-      "name": "Sakana: Sakana Namazu",
-      "context_length": 262144,
-      "input": 0.95,
-      "output": 4,
-      "cache_read_price": 0.15,
-      "max_completion_tokens": 65536,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "reasoning",
-        "reasoning_effort",
-        "structured_outputs",
-        "tool_choice",
-        "tools",
-        "web_search_options"
-      ],
-      "created": 1786410129,
-      "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts.",
       "hugging_face_id": null
     },
     {
@@ -6924,6 +6924,35 @@
       "hugging_face_id": null
     },
     {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "context_length": 1000000,
+      "input": 0.7999999999999999,
+      "output": 3.1,
+      "cache_read_price": 0.049999999999999996,
+      "max_completion_tokens": 524288,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "created": 1796311489,
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workl",
+      "hugging_face_id": null
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "context_length": 1048576,
@@ -7152,7 +7181,7 @@
     {
       "id": "stepfun/step-5",
       "name": "StepFun: Step 5",
-      "context_length": 1000000,
+      "context_length": 1048576,
       "input": 1,
       "output": 2.7,
       "cache_read_price": 0.09999999999999999,
@@ -7166,51 +7195,27 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
         "tools",
+        "top_k",
         "top_logprobs",
         "top_p"
       ],
       "created": 1796019325,
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. C",
-      "hugging_face_id": null
-    },
-    {
-      "id": "tngtech/deepseek-r1t2-chimera",
-      "name": "TNG: DeepSeek R1T2 Chimera",
-      "context_length": 131072,
-      "input": 1,
-      "output": 2.625,
-      "cache_read_price": 0.02,
-      "max_completion_tokens": 32768,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "top_k",
-        "top_p"
-      ],
-      "created": 1751986985,
-      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from ",
-      "hugging_face_id": "tngtech/DeepSeek-TNG-R1T2-Chimera"
+      "hugging_face_id": "stepfun-ai/Step-5"
     },
     {
       "id": "qwen/qwen3.5-27b",
@@ -8675,8 +8680,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.8899999999999999,
+      "output": 1.5069,
       "cache_read_price": 0.19999999999999998,
       "max_completion_tokens": 393216,
       "modality": "text->text",
@@ -8687,7 +8692,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -8703,7 +8707,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "created": 1777000679,
@@ -9409,6 +9412,45 @@
       "hugging_face_id": null
     },
     {
+      "id": "meta/muse-glimmer-30b",
+      "name": "Meta: Muse Glimmer 30B",
+      "context_length": 131072,
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read_price": 0.04,
+      "max_completion_tokens": 16384,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1786302394,
+      "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on con",
+      "hugging_face_id": "meta-models/Muse-Glimmer-30B"
+    },
+    {
       "id": "thinkingmachines/inkling-small",
       "name": "Thinking Machines: Inkling Small",
       "context_length": 524288,
@@ -9670,45 +9712,6 @@
       "hugging_face_id": null
     },
     {
-      "id": "meta/muse-glimmer-30b",
-      "name": "Meta: Muse Glimmer 30B",
-      "context_length": 131072,
-      "input": 0.25,
-      "output": 1.1,
-      "cache_read_price": 0.03,
-      "max_completion_tokens": 117964,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1786302394,
-      "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on con",
-      "hugging_face_id": "meta-models/Muse-Glimmer-30B"
-    },
-    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "context_length": 262144,
@@ -9840,10 +9843,10 @@
       "id": "reflection/beam-1.0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
       "context_length": 1048576,
-      "input": 0.25,
+      "input": 0.3,
       "output": 1,
-      "cache_read_price": 0.049999999999999996,
-      "max_completion_tokens": 131072,
+      "cache_read_price": 0.04,
+      "max_completion_tokens": 943718,
       "modality": "text->text",
       "input_modalities": [
         "text"
@@ -10055,12 +10058,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
         "response_format",
-        "seed",
-        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -10361,6 +10359,40 @@
       "created": 1780491783,
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities",
       "hugging_face_id": null
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "name": "inclusionAI: Ling 3.1 Flash",
+      "context_length": 1048576,
+      "input": 0.3,
+      "output": 0.8999999999999999,
+      "cache_read_price": 0.06,
+      "max_completion_tokens": 262144,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1790950024,
+      "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
+      "hugging_face_id": "inclusionAI/Ling-3.1-flash"
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -11050,6 +11082,40 @@
       "hugging_face_id": null
     },
     {
+      "id": "ricursiveai/ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "context_length": 131072,
+      "input": 0.19999999999999998,
+      "output": 0.6,
+      "cache_read_price": 0.02,
+      "max_completion_tokens": 117964,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1793818990,
+      "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
+      "hugging_face_id": "ricursiveAI/Ripple-65B-Preview"
+    },
+    {
       "id": "minimax/minimax-m3.1-flash",
       "name": "MiniMax: MiniMax M3.1 Flash",
       "context_length": 1048576,
@@ -11492,8 +11558,10 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -12101,7 +12169,7 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "context_length": 1048576,
-      "input": 0.051,
+      "input": 0.0505,
       "output": 0.48,
       "cache_read_price": 0.018,
       "max_completion_tokens": 943718,
@@ -12815,43 +12883,6 @@
       "hugging_face_id": "meta-llama/Llama-3.2-3B-Instruct"
     },
     {
-      "id": "ricursiveai/ripple-65b-preview",
-      "name": "Ricursive: Ripple 65B Preview",
-      "context_length": 1048576,
-      "input": 0.09999999999999999,
-      "output": 0.3,
-      "cache_read_price": 0.024999999999999998,
-      "max_completion_tokens": 131072,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1793818990,
-      "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-      "hugging_face_id": "ricursiveAI/Ripple-65B-Preview"
-    },
-    {
       "id": "mistralai/mistral-small-2603:batch",
       "name": "Mistral: Mistral Small 4 (batch)",
       "context_length": 262144,
@@ -13254,6 +13285,46 @@
       "hugging_face_id": null
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "context_length": 1048576,
+      "input": 0.0458,
+      "output": 0.27,
+      "cache_read_price": 0.035,
+      "max_completion_tokens": 943718,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_a",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1785478908,
+      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731"
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "context_length": 1000000,
@@ -13585,80 +13656,6 @@
       "hugging_face_id": "inference-net/schematron-v2-llama-3.2-3b"
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "context_length": 1048576,
-      "input": 0.13,
-      "output": 0.22999999999999998,
-      "cache_read_price": 0.125,
-      "max_completion_tokens": 943718,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_a",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1785478908,
-      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731"
-    },
-    {
-      "id": "inclusionai/ling-3.1-flash",
-      "name": "inclusionAI: Ling 3.1 Flash",
-      "context_length": 1048576,
-      "input": 0.075,
-      "output": 0.22499999999999998,
-      "cache_read_price": 0.015,
-      "max_completion_tokens": 262144,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1790950024,
-      "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
-      "hugging_face_id": "inclusionAI/Ling-3.1-flash"
-    },
-    {
       "id": "liquid/lfm-3-1.7b",
       "name": "LiquidAI: LFM3-1.7B",
       "context_length": 262144,
@@ -13736,37 +13733,6 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a ",
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
-      "context_length": 524288,
-      "input": 0.049999999999999996,
-      "output": 0.19999999999999998,
-      "cache_read_price": 0.005,
-      "max_completion_tokens": 131072,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "created": 1790160358,
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is ",
-      "hugging_face_id": null
     },
     {
       "id": "~deepseek/deepseek-flash-latest",
@@ -14242,11 +14208,11 @@
     {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "context_length": 1048576,
-      "input": 0.049999999999999996,
+      "context_length": 262144,
+      "input": 0.06,
       "output": 0.16,
-      "cache_read_price": 0.01,
-      "max_completion_tokens": 943718,
+      "cache_read_price": 0.03,
+      "max_completion_tokens": 32768,
       "modality": "text->text",
       "input_modalities": [
         "text"
@@ -14361,10 +14327,8 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -15134,7 +15098,7 @@
     },
     {
       "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "context_length": 524288,
       "input": 0.01,
       "output": 0.04,
@@ -15160,7 +15124,7 @@
         "top_p"
       ],
       "created": 1795562304,
-      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K co",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K co",
       "hugging_face_id": null
     },
     {
