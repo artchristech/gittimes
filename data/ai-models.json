@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T12:25:29.838Z",
+  "syncedAt": "2026-12-23T11:59:55.257Z",
   "source": "openrouter",
   "stats": {
     "total": 12,
@@ -84,10 +84,10 @@
       "openrouterId": "openai/gpt-5.6-sol",
       "label": "GPT-5.6 Sol",
       "provider": "OpenAI",
-      "input": 5,
-      "output": 30,
+      "input": 5.5,
+      "output": 33,
       "context_length": 1050000,
-      "cache_read_price": 0.5,
+      "cache_read_price": 0.55,
       "max_completion_tokens": 128000,
       "modality": "text+image+file->text",
       "input_modalities": [
@@ -452,6 +452,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -546,8 +547,8 @@
       "label": "Kimi K3.1 Pro",
       "openrouterId": "moonshotai/kimi-k3.1-pro",
       "provider": "Moonshot",
-      "input": 0.2298,
-      "output": 8.991000000000001,
+      "input": 0.3,
+      "output": 8,
       "context_length": 1048576,
       "created": 1792778188,
       "source": "banner-slot"
@@ -728,6 +729,12 @@
       "created": 1796749366
     },
     {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "outputPrice": 3.75,
+      "created": 1796749366
+    },
+    {
       "id": "mistralai/pixtral-large-2502",
       "name": "Mistral: Pixtral Large 2502",
       "outputPrice": 6,
@@ -737,12 +744,6 @@
       "id": "google/gemini-4-neon",
       "name": "Google: Gemini 4 Neon",
       "outputPrice": 15,
-      "created": 1795006977
-    },
-    {
-      "id": "google/gemini-4-neon:batch",
-      "name": "Google: Gemini 4 Neon (batch)",
-      "outputPrice": 7.5,
       "created": 1795006977
     }
   ],
@@ -1444,6 +1445,37 @@
       "hugging_face_id": null
     },
     {
+      "id": "openai/gpt-5.6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "context_length": 1050000,
+      "input": 5.5,
+      "output": 33,
+      "cache_read_price": 0.55,
+      "max_completion_tokens": 128000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "created": 1783590850,
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at c",
+      "hugging_face_id": null
+    },
+    {
       "id": "sakana/fugu-ultra-v2",
       "name": "Sakana: Fugu Ultra v2",
       "context_length": 1000000,
@@ -1499,37 +1531,6 @@
       ],
       "created": 1783590854,
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-qu",
-      "hugging_face_id": null
-    },
-    {
-      "id": "openai/gpt-5.6-sol",
-      "name": "OpenAI: GPT-5.6 Sol",
-      "context_length": 1050000,
-      "input": 5,
-      "output": 30,
-      "cache_read_price": 0.5,
-      "max_completion_tokens": 128000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_completion_tokens",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "tool_choice",
-        "tools",
-        "verbosity"
-      ],
-      "created": 1783590850,
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at c",
       "hugging_face_id": null
     },
     {
@@ -3383,6 +3384,36 @@
       "hugging_face_id": "moonshotai/Kimi-K3"
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "context_length": 1000000,
+      "input": 2,
+      "output": 10,
+      "cache_read_price": 0.09999999999999999,
+      "max_completion_tokens": 128000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "created": 1797877359,
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anth",
+      "hugging_face_id": null
+    },
+    {
       "id": "anthropic/claude-sonnet-5.6",
       "name": "Anthropic: Claude Sonnet 5.6",
       "context_length": 1000000,
@@ -4343,12 +4374,45 @@
       "hugging_face_id": null
     },
     {
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+      "context_length": 1048576,
+      "input": 4.35,
+      "output": 8.7,
+      "cache_read_price": 0.036,
+      "max_completion_tokens": 131072,
+      "modality": "text+image+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "created": 1790021267,
+      "description": "MiMo-V2.6-Pro-UltraSpeed is the fast speed edition of Xiaomi's flagship foundation model, MiMo-V2.6-Pro. Built from the same 1T MiMo-V2.6-Pro checkpoint, it mat",
+      "hugging_face_id": null
+    },
+    {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "context_length": 1048576,
-      "input": 0.2298,
-      "output": 8.991000000000001,
-      "cache_read_price": 0.17205,
+      "input": 0.3,
+      "output": 8,
+      "cache_read_price": 0.15,
       "max_completion_tokens": 943718,
       "modality": "text+image+video->text",
       "input_modalities": [
@@ -4388,9 +4452,9 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "context_length": 1048576,
-      "input": 0.2298,
-      "output": 8.991000000000001,
-      "cache_read_price": 0.17205,
+      "input": 0.3,
+      "output": 8,
+      "cache_read_price": 0.15,
       "max_completion_tokens": 943718,
       "modality": "text+image+video->text",
       "input_modalities": [
@@ -4425,39 +4489,6 @@
       "created": 1792778188,
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is bu",
       "hugging_face_id": "moonshotai/Kimi-K3.1-Pro"
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-      "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
-      "context_length": 1048576,
-      "input": 4.35,
-      "output": 8.7,
-      "cache_read_price": 0.036,
-      "max_completion_tokens": 131072,
-      "modality": "text+image+audio+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "audio"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "created": 1790021267,
-      "description": "MiMo-V2.6-Pro-UltraSpeed is the fast speed edition of Xiaomi's flagship foundation model, MiMo-V2.6-Pro. Built from the same 1T MiMo-V2.6-Pro checkpoint, it mat",
-      "hugging_face_id": null
     },
     {
       "id": "openai/gpt-4.1",
@@ -5484,6 +5515,36 @@
       ],
       "created": 1790199651,
       "description": "GLM-5.3-Prime is the high-speed variant of Z.ai's GLM-5.3, inheriting its full capabilities while delivering 1.5–2× the output throughput through inference acce",
+      "hugging_face_id": null
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "context_length": 1000000,
+      "input": 1,
+      "output": 5,
+      "cache_read_price": 0.049999999999999996,
+      "max_completion_tokens": 128000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "created": 1797877358,
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-t",
       "hugging_face_id": null
     },
     {
@@ -6592,6 +6653,33 @@
       "hugging_face_id": null
     },
     {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "context_length": 131072,
+      "input": 0.75,
+      "output": 3.75,
+      "cache_read_price": 0.075,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text+image",
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "reasoning",
+        "reasoning_effort",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "created": 1796749366,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns im",
+      "hugging_face_id": null
+    },
+    {
       "id": "google/gemini-4-hydrogen:batch",
       "name": "Google: Gemini 4 Hydrogen (batch)",
       "context_length": 1048576,
@@ -7312,40 +7400,6 @@
       "hugging_face_id": null
     },
     {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "context_length": 131072,
-      "input": 1,
-      "output": 3,
-      "cache_read_price": 0.19999999999999998,
-      "max_completion_tokens": 117964,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1756235463,
-      "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can",
-      "hugging_face_id": "NousResearch/Hermes-4-405B"
-    },
-    {
       "id": "amazon/nova-2-lite-v1",
       "name": "Amazon: Nova 2 Lite",
       "context_length": 1000000,
@@ -7854,6 +7908,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -9337,6 +9392,42 @@
       "hugging_face_id": null
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "context_length": 1048576,
+      "input": 0.448,
+      "output": 1.357,
+      "cache_read_price": 0.015,
+      "max_completion_tokens": 131072,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "created": 1796147413,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T",
+      "hugging_face_id": "Amazon-FMR/Ergo"
+    },
+    {
       "id": "qwen/qwen3.7-plus",
       "name": "Qwen: Qwen3.7 Plus",
       "context_length": 1000000,
@@ -9480,7 +9571,7 @@
       "input": 0.04,
       "output": 1.25,
       "cache_read_price": 0.01632,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 235929,
       "modality": "text+image+video->text",
       "input_modalities": [
         "text",
@@ -9492,6 +9583,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -9634,42 +9726,6 @@
       "created": 1787086655,
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with ",
       "hugging_face_id": "zai-org/GLM-5.3"
-    },
-    {
-      "id": "amazon/ergo-1.0:batch",
-      "name": "Amazon Ergo (batch)",
-      "context_length": 1048576,
-      "input": 0.40299999999999997,
-      "output": 1.2249999999999999,
-      "cache_read_price": 0.015,
-      "max_completion_tokens": 131072,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "created": 1796147413,
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T",
-      "hugging_face_id": "Amazon-FMR/Ergo"
     },
     {
       "id": "meta/muse-glimmer-1.5",
@@ -10143,10 +10199,10 @@
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "context_length": 262144,
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 1.1,
-      "cache_read_price": 0.07,
-      "max_completion_tokens": 235929,
+      "cache_read_price": null,
+      "max_completion_tokens": 16384,
       "modality": "text->text",
       "input_modalities": [
         "text"
@@ -10332,6 +10388,45 @@
       "created": 1794261847,
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is ",
       "hugging_face_id": "thinkingmachines/Inkling-2-Small"
+    },
+    {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "name": "Qwen: Qwen3.5-35B-A3B",
+      "context_length": 262144,
+      "input": 0.15,
+      "output": 1,
+      "cache_read_price": 0.049999999999999996,
+      "max_completion_tokens": 235929,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1772053822,
+      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixtur",
+      "hugging_face_id": "Qwen/Qwen3.5-35B-A3B"
     },
     {
       "id": "deepseek/deepseek-v3.1-terminus",
@@ -10808,6 +10903,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -11252,45 +11348,6 @@
       "hugging_face_id": null
     },
     {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "context_length": 262144,
-      "input": 0.065,
-      "output": 0.75,
-      "cache_read_price": 0.0325,
-      "max_completion_tokens": 131072,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1772053822,
-      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixtur",
-      "hugging_face_id": "Qwen/Qwen3.5-35B-A3B"
-    },
-    {
       "id": "mistralai/mistral-large-2512:batch",
       "name": "Mistral: Mistral Large 3 2512 (batch)",
       "context_length": 262144,
@@ -11587,90 +11644,6 @@
       "created": 1792379569,
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in comple",
       "hugging_face_id": "MiniMaxAI/MiniMax-M3.1-Flash"
-    },
-    {
-      "id": "~z-ai/glm-flash-latest",
-      "name": "Z.ai: GLM Flash Latest",
-      "context_length": 1048576,
-      "input": 0.11,
-      "output": 0.6,
-      "cache_read_price": 0.02,
-      "max_completion_tokens": 943718,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1787817633,
-      "description": "This model always redirects to the latest model in the GLM Flash family.",
-      "hugging_face_id": null
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "context_length": 1048576,
-      "input": 0.11,
-      "output": 0.6,
-      "cache_read_price": 0.02,
-      "max_completion_tokens": 943718,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1787752741,
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention arc",
-      "hugging_face_id": "zai-org/GLM-5.3-Flash"
     },
     {
       "id": "upstage/solar-pro4",
@@ -12086,7 +12059,7 @@
       "input": 0.09999999999999999,
       "output": 0.5,
       "cache_read_price": 0.004,
-      "max_completion_tokens": 524288,
+      "max_completion_tokens": 943718,
       "modality": "text+image+file+audio+video->text",
       "input_modalities": [
         "text",
@@ -12606,90 +12579,6 @@
       "hugging_face_id": null
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "context_length": 1048576,
-      "input": 0.034,
-      "output": 0.45999999999999996,
-      "cache_read_price": 0.009,
-      "max_completion_tokens": 943718,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "strict_tool_schemas",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1797250980,
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "context_length": 1048576,
-      "input": 0.034,
-      "output": 0.45999999999999996,
-      "cache_read_price": 0.009,
-      "max_completion_tokens": 943718,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "strict_tool_schemas",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1789399150,
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "hugging_face_id": null
-    },
-    {
       "id": "mistralai/codestral-2508:batch",
       "name": "Mistral: Codestral 2508 (batch)",
       "context_length": 256000,
@@ -12866,6 +12755,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13567,6 +13457,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13952,6 +13843,90 @@
       "hugging_face_id": null
     },
     {
+      "id": "~z-ai/glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest",
+      "context_length": 1048576,
+      "input": 0.075,
+      "output": 0.25,
+      "cache_read_price": 0.015,
+      "max_completion_tokens": 943718,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1787817633,
+      "description": "This model always redirects to the latest model in the GLM Flash family.",
+      "hugging_face_id": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "context_length": 1048576,
+      "input": 0.075,
+      "output": 0.25,
+      "cache_read_price": 0.015,
+      "max_completion_tokens": 943718,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1787752741,
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention arc",
+      "hugging_face_id": "zai-org/GLM-5.3-Flash"
+    },
+    {
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral: Mistral 5 Flash",
       "context_length": 1048576,
@@ -13984,6 +13959,47 @@
       "created": 1797522689,
       "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offer",
       "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "context_length": 1048576,
+      "input": 0.06,
+      "output": 0.24,
+      "cache_read_price": 0.012,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1795227585,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
+      "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -14021,40 +14037,6 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
       "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "context_length": 262144,
-      "input": 0.06,
-      "output": 0.24,
-      "cache_read_price": 0.012,
-      "max_completion_tokens": 235929,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "created": 1765731275,
-      "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems",
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
     },
     {
       "id": "qwen/qwen3-14b",
@@ -14391,44 +14373,6 @@
       "hugging_face_id": "RekaAI/reka-flash-3"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input": 0.045,
-      "output": 0.19399999999999998,
-      "cache_read_price": 0.002,
-      "max_completion_tokens": 943718,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "created": 1797250980,
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
       "id": "qwen/qwen4-35b-a3b:batch",
       "name": "Qwen: Qwen4 35B A3B (batch)",
       "context_length": 1048576,
@@ -14656,6 +14600,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -15122,6 +15067,48 @@
       "hugging_face_id": "openai/gpt-oss-120b"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "context_length": 1048576,
+      "input": 0.019000000000000003,
+      "output": 0.13,
+      "cache_read_price": 0.0006,
+      "max_completion_tokens": 4096,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
       "id": "prism-ml/ternary-bonsai-2-9b",
       "name": "PrismML: Ternary Bonsai 2 9B",
       "context_length": 262144,
@@ -15156,6 +15143,48 @@
       "created": 1792130995,
       "description": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights p",
       "hugging_face_id": "prism-ml/Ternary-Bonsai-2-9B-gguf"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "context_length": 1048576,
+      "input": 0.019000000000000003,
+      "output": 0.13,
+      "cache_read_price": 0.0006,
+      "max_completion_tokens": 4096,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1789399150,
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "hugging_face_id": null
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -15351,6 +15380,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -15537,13 +15567,13 @@
       "hugging_face_id": "mistralai/Ministral-3-3B-Instruct-2512"
     },
     {
-      "id": "thinkingmachines/inkling-2-mini",
-      "name": "Thinking Machines: Inkling 2 Mini",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context_length": 1048576,
-      "input": 0.02475,
-      "output": 0.099,
-      "cache_read_price": 0.011760000000000001,
-      "max_completion_tokens": 65536,
+      "input": 0.026000000000000002,
+      "output": 0.098,
+      "cache_read_price": 0.001,
+      "max_completion_tokens": 943718,
       "modality": "text+image->text",
       "input_modalities": [
         "text",
@@ -15553,8 +15583,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -15570,12 +15598,11 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
-      "created": 1795227585,
-      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
-      "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -15712,40 +15739,6 @@
       "created": 1787752741,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention arc",
       "hugging_face_id": "zai-org/GLM-5.3-Flash"
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "context_length": 262144,
-      "input": 0.020999999999999998,
-      "output": 0.063,
-      "cache_read_price": 0.004200000000000001,
-      "max_completion_tokens": 32768,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1784818580,
-      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *tok",
-      "hugging_face_id": "inclusionAI/Ling-3.0-flash"
     },
     {
       "id": "google/gemma-3-4b-it",
