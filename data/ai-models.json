@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-23T11:59:55.257Z",
+  "syncedAt": "2026-12-24T12:08:26.443Z",
   "source": "openrouter",
   "stats": {
     "total": 12,
     "matched": 12,
     "missed": 0,
-    "catalog": 461,
+    "catalog": 463,
     "bannerSlots": 7
   },
   "models": [
@@ -452,7 +452,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -707,7 +706,7 @@
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-      "outputPrice": 1.4,
+      "outputPrice": 1.1,
       "created": 1797250980
     },
     {
@@ -1896,6 +1895,24 @@
       "hugging_face_id": null
     },
     {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "context_length": 32000,
+      "input": 4,
+      "output": 22,
+      "cache_read_price": null,
+      "max_completion_tokens": 28800,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [],
+      "created": 1797368414,
+      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns ",
+      "hugging_face_id": null
+    },
+    {
       "id": "anthropic/claude-opus-5.6",
       "name": "Anthropic: Claude Opus 5.6",
       "context_length": 1000000,
@@ -2227,6 +2244,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -2338,24 +2356,6 @@
       ],
       "created": 1776795361,
       "description": "This model always redirects to the latest model in the Claude Opus family.",
-      "hugging_face_id": null
-    },
-    {
-      "id": "juice/juice-1",
-      "name": "MagicPath: Juice 1",
-      "context_length": 32000,
-      "input": 3.1999999999999997,
-      "output": 17.6,
-      "cache_read_price": null,
-      "max_completion_tokens": 28800,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [],
-      "created": 1797368414,
-      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns ",
       "hugging_face_id": null
     },
     {
@@ -6224,6 +6224,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -6265,6 +6266,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -6381,6 +6383,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -7908,7 +7911,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8973,8 +8975,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.8899999999999999,
+      "output": 1.5016,
       "cache_read_price": 0.19999999999999998,
       "max_completion_tokens": 393216,
       "modality": "text->text",
@@ -8985,7 +8987,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -9002,7 +9003,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "created": 1777000679,
@@ -9265,138 +9265,11 @@
       "hugging_face_id": "mistralai/Mistral-Large-3-675B-Instruct-2512"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-      "context_length": 1048576,
-      "input": 0.55,
-      "output": 1.4,
-      "cache_read_price": 0.077,
-      "max_completion_tokens": 393216,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1797250980,
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-      "id": "aion-labs/aion-3.5-mini",
-      "name": "AionLabs: Aion 3.5 Mini",
-      "context_length": 262144,
-      "input": 0.7,
-      "output": 1.4,
-      "cache_read_price": 0.18,
-      "max_completion_tokens": 32768,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "created": 1790170962,
-      "description": "Aion 3.5 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It is the smaller, lower-cost sibling of Ai",
-      "hugging_face_id": null
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest:tee",
-      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-      "context_length": 1048576,
-      "input": 0.55,
-      "output": 1.4,
-      "cache_read_price": 0.077,
-      "max_completion_tokens": 393216,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1789399150,
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "hugging_face_id": null
-    },
-    {
-      "id": "aion-labs/aion-3.0-mini",
-      "name": "AionLabs: Aion-3.0-Mini",
-      "context_length": 131072,
-      "input": 0.7,
-      "output": 1.4,
-      "cache_read_price": 0.18,
-      "max_completion_tokens": 32768,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "created": 1783443096,
-      "description": "Aion-3.0 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the DeepSeek family of models. It uses a collaborative generation pro",
-      "hugging_face_id": null
-    },
-    {
       "id": "amazon/ergo-1.0:batch",
       "name": "Amazon Ergo (batch)",
       "context_length": 1048576,
-      "input": 0.448,
-      "output": 1.357,
+      "input": 0.48500000000000004,
+      "output": 1.466,
       "cache_read_price": 0.015,
       "max_completion_tokens": 131072,
       "modality": "text->text",
@@ -9426,6 +9299,59 @@
       "created": 1796147413,
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T",
       "hugging_face_id": "Amazon-FMR/Ergo"
+    },
+    {
+      "id": "aion-labs/aion-3.5-mini",
+      "name": "AionLabs: Aion 3.5 Mini",
+      "context_length": 262144,
+      "input": 0.7,
+      "output": 1.4,
+      "cache_read_price": 0.18,
+      "max_completion_tokens": 32768,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "created": 1790170962,
+      "description": "Aion 3.5 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It is the smaller, lower-cost sibling of Ai",
+      "hugging_face_id": null
+    },
+    {
+      "id": "aion-labs/aion-3.0-mini",
+      "name": "AionLabs: Aion-3.0-Mini",
+      "context_length": 131072,
+      "input": 0.7,
+      "output": 1.4,
+      "cache_read_price": 0.18,
+      "max_completion_tokens": 32768,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "created": 1783443096,
+      "description": "Aion-3.0 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the DeepSeek family of models. It uses a collaborative generation pro",
+      "hugging_face_id": null
     },
     {
       "id": "qwen/qwen3.7-plus",
@@ -9746,6 +9672,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -9799,35 +9726,6 @@
       "created": 1793655334,
       "description": "Motif 3 is a Mixture-of-Experts language model from Motif Technologies, with 314B total and 13.2B active parameters. It is a general-purpose multilingual model ",
       "hugging_face_id": "Motif-Technologies/Motif-3"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "context_length": 1048576,
-      "input": 0.3,
-      "output": 1.2,
-      "cache_read_price": 0.006,
-      "max_completion_tokens": 943718,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "tool_choice",
-        "tools",
-        "top_logprobs"
-      ],
-      "created": 1792225624,
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a ",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -10196,6 +10094,120 @@
       "hugging_face_id": null
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "context_length": 1048576,
+      "input": 0.21,
+      "output": 1.1,
+      "cache_read_price": 0.0021000000000000003,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "context_length": 1048576,
+      "input": 0.21,
+      "output": 1.1,
+      "cache_read_price": 0.0021000000000000003,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1792225624,
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a ",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "context_length": 1048576,
+      "input": 0.21,
+      "output": 1.1,
+      "cache_read_price": 0.0021000000000000003,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1789399150,
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "hugging_face_id": null
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "context_length": 262144,
@@ -10393,10 +10405,10 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "context_length": 262144,
-      "input": 0.15,
+      "input": 0.14,
       "output": 1,
       "cache_read_price": 0.049999999999999996,
-      "max_completion_tokens": 235929,
+      "max_completion_tokens": 81920,
       "modality": "text+image+video->text",
       "input_modalities": [
         "text",
@@ -10903,7 +10915,6 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -11509,7 +11520,7 @@
       "context_length": 1048576,
       "input": 0.21559999999999999,
       "output": 0.6468,
-      "cache_read_price": 0.00686,
+      "cache_read_price": 0.0069,
       "max_completion_tokens": 262144,
       "modality": "text+image->text",
       "input_modalities": [
@@ -12059,7 +12070,7 @@
       "input": 0.09999999999999999,
       "output": 0.5,
       "cache_read_price": 0.004,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "modality": "text+image+file+audio+video->text",
       "input_modalities": [
         "text",
@@ -12755,7 +12766,6 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13223,6 +13233,7 @@
       ],
       "supported_parameters": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -13531,7 +13542,7 @@
       "context_length": 1048576,
       "input": 0.098,
       "output": 0.29400000000000004,
-      "cache_read_price": 0.0029400000000000003,
+      "cache_read_price": 0.0029,
       "max_completion_tokens": 393216,
       "modality": "text+image->text",
       "input_modalities": [
@@ -13566,45 +13577,6 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a ",
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "name": "Tencent: Hy4 flash",
-      "context_length": 1048576,
-      "input": 0.07,
-      "output": 0.28099999999999997,
-      "cache_read_price": 0.003,
-      "max_completion_tokens": 65536,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1794838706,
-      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count ",
-      "hugging_face_id": "tencent/Hy4-flash"
     },
     {
       "id": "xiaomi/mimo-v2.6-flash",
@@ -13861,7 +13833,6 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -13903,7 +13874,6 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -13959,47 +13929,6 @@
       "created": 1797522689,
       "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offer",
       "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-mini",
-      "name": "Thinking Machines: Inkling 2 Mini",
-      "context_length": 1048576,
-      "input": 0.06,
-      "output": 0.24,
-      "cache_read_price": 0.012,
-      "max_completion_tokens": 65536,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1795227585,
-      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
-      "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -14976,6 +14905,82 @@
       "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731"
     },
     {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "context_length": 1048576,
+      "input": 0.035,
+      "output": 0.14049999999999999,
+      "cache_read_price": 0.0015,
+      "max_completion_tokens": 65536,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "created": 1798084902,
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai",
+      "hugging_face_id": "tencent/Hy4.1-flash"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "context_length": 1048576,
+      "input": 0.035,
+      "output": 0.14049999999999999,
+      "cache_read_price": 0.0015,
+      "max_completion_tokens": 471859,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1794838706,
+      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count ",
+      "hugging_face_id": "tencent/Hy4-flash"
+    },
+    {
       "id": "microsoft/phi-4",
       "name": "Microsoft: Phi 4",
       "context_length": 16384,
@@ -15067,13 +15072,13 @@
       "hugging_face_id": "openai/gpt-oss-120b"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "context_length": 1048576,
-      "input": 0.019000000000000003,
-      "output": 0.13,
-      "cache_read_price": 0.0006,
-      "max_completion_tokens": 4096,
+      "input": 0.035,
+      "output": 0.133,
+      "cache_read_price": 0.001,
+      "max_completion_tokens": 943718,
       "modality": "text+image->text",
       "input_modalities": [
         "text",
@@ -15083,8 +15088,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -15095,13 +15098,11 @@
         "response_format",
         "seed",
         "stop",
-        "strict_tool_schemas",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "created": 1797250980,
@@ -15143,48 +15144,6 @@
       "created": 1792130995,
       "description": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights p",
       "hugging_face_id": "prism-ml/Ternary-Bonsai-2-9B-gguf"
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "context_length": 1048576,
-      "input": 0.019000000000000003,
-      "output": 0.13,
-      "cache_read_price": 0.0006,
-      "max_completion_tokens": 4096,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "strict_tool_schemas",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1789399150,
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "hugging_face_id": null
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -15467,6 +15426,90 @@
       "hugging_face_id": "Gryphe/MythoMax-L2-13b"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "context_length": 1048576,
+      "input": 0.02,
+      "output": 0.09999999999999999,
+      "cache_read_price": 0.018,
+      "max_completion_tokens": 943718,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "context_length": 1048576,
+      "input": 0.02,
+      "output": 0.09999999999999999,
+      "cache_read_price": 0.018,
+      "max_completion_tokens": 943718,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1789399150,
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "hugging_face_id": null
+    },
+    {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "context_length": 262144,
@@ -15567,13 +15610,47 @@
       "hugging_face_id": "mistralai/Ministral-3-3B-Instruct-2512"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "context_length": 131072,
+      "input": 0.049999999999999996,
+      "output": 0.09999999999999999,
+      "cache_read_price": null,
+      "max_completion_tokens": 16384,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1741905510,
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 language",
+      "hugging_face_id": "google/gemma-3-4b-it"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Thinking Machines: Inkling 2 Mini",
       "context_length": 1048576,
-      "input": 0.026000000000000002,
-      "output": 0.098,
-      "cache_read_price": 0.001,
-      "max_completion_tokens": 943718,
+      "input": 0.02475,
+      "output": 0.099,
+      "cache_read_price": 0.011760000000000001,
+      "max_completion_tokens": 65536,
       "modality": "text+image->text",
       "input_modalities": [
         "text",
@@ -15583,6 +15660,8 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -15598,11 +15677,12 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
-      "created": 1797250980,
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      "created": 1795227585,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
+      "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -15634,41 +15714,6 @@
       "created": 1738255409,
       "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it featur",
       "hugging_face_id": "mistralai/Mistral-Small-24B-Instruct-2501"
-    },
-    {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "context_length": 131072,
-      "input": 0.049999999999999996,
-      "output": 0.08,
-      "cache_read_price": 0.024999999999999998,
-      "max_completion_tokens": 117964,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1721692800,
-      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated s",
-      "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct"
     },
     {
       "id": "mistralai/ministral-8b-2512:batch",
@@ -15741,40 +15786,6 @@
       "hugging_face_id": "zai-org/GLM-5.3-Flash"
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
-      "context_length": 131072,
-      "input": 0.04,
-      "output": 0.049999999999999996,
-      "cache_read_price": 0.02,
-      "max_completion_tokens": 117964,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1741905510,
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 language",
-      "hugging_face_id": "google/gemma-3-4b-it"
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
       "context_length": 8192,
@@ -15805,6 +15816,41 @@
       "created": 1723507200,
       "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models, designed to balance creativity with impr",
       "hugging_face_id": "Sao10K/L3-8B-Lunaris-v1"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "context_length": 131072,
+      "input": 0.02,
+      "output": 0.04,
+      "cache_read_price": null,
+      "max_completion_tokens": 16384,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1721692800,
+      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated s",
+      "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct"
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -15840,6 +15886,27 @@
       "created": 1721347200,
       "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, Ger",
       "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407"
+    },
+    {
+      "id": "scaledown/toolcall-fast",
+      "name": "ScaleDown: Toolcall Fast",
+      "context_length": 100000,
+      "input": 0.04,
+      "output": 0,
+      "cache_read_price": null,
+      "max_completion_tokens": 90000,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "max_tokens",
+        "tool_choice",
+        "tools"
+      ],
+      "created": 1797356898,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is cons",
+      "hugging_face_id": null
     },
     {
       "id": "scaledown/summarize",
