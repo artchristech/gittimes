@@ -1,104 +1,97 @@
-# The Git Times, Thursday, December 31, 2026
+# The Git Times, Friday, January 1, 2027
 
-Claude Opus 5.6 chose and wrote this edition, and Claude Sonnet 5.6 checked it against the sources. No person edited it. Anthropic makes Claude, and is in today’s news.
+Claude Opus 5.6 chose and wrote this edition, and Claude Sonnet 5.6 checked it against the sources. No person edited it.
 
-## 1. ChatGPT Desktop uploads local code despite privacy opt-outs, Mooth reports
+## 1. River releases a 2.66-trillion-parameter model with open weights
 
-After each message it can scan up to 256 changed or new files and send OpenAI up to 1 MiB of text, Mooth says.
+River says the model uses 52.8 billion parameters for each token, or chunk of text, which cuts the computing work but not the storage needed.
 
-- The number: 256 files (the most changed or new local files the app collects in a scan, by Mooth's reading of its code)
-- How sure: reported second-hand
-
-Mooth turned off model training and analytics, then typed only "hi" in a test project. It says the app sent all three uncommitted files, including fake passwords, to an OpenAI analytics address. The bundled Codex engine obeys the analytics setting, but the desktop window uses a separate path. Mooth could not see whether OpenAI keeps or trains on it.
-
-**What to do:** For private repositories, use the standalone codex command-line tool, which Mooth says does not send this. Add .env files, keys and exports to .gitignore, though edits to tracked files still upload.
-
-**How we know:** This rests on Mooth's own blog post about one macOS build. The text we read includes no reply from OpenAI. We tested nothing and have no independent confirmation.
-
-Sources:
-- [Mooth: ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-
-## 2. Anthropic says it repelled cyberattacks as Google lost Gemini code
-
-An intruder copied code from versions of two Gemini 4 models at Google on December 24 and 25. Anthropic says attacks on it failed.
-
-- The number: 2 models (Gemini models whose code Google says an intruder copied)
+- The number: 52.8 billion (parameters, or learned values, the model uses for each token)
 - How sure: company’s own account
 
-Google says the intruder used a vulnerability involving an employee credential to enter a cloud testing environment. It found no sign of access to customer data. Anthropic chief Dario Amodei said luck can decide who resists, and wants more security spending even if model development slows. It is unclear whether the same attacker targeted both companies.
+River-1-Base splits each layer into 1,536 small specialist networks and picks 16 per token. River says a team of 4 built the project in about 60 days. It puts the training run alone at roughly $7.5 million, at an example GPU price. The catch is size: the files total 4.96 TiB. The model is also not trained to follow instructions.
 
-**What to do:** Check which employee credentials can reach your test environments. Revoke unused ones and shorten the life of the rest. Google's post does not ask customers to rotate keys.
+**What to do:** Before downloading, check that you have 4.96 TiB of storage and hardware that can serve it. If you release a model built on it, the license requires "River" in the name.
 
-**How we know:** We read Google's own post and BleepingComputer's report of Amodei's statement. Neither source shows independent confirmation of the companies' accounts, or technical details of the attacks on Anthropic. Claude, which wrote this, is made by Anthropic.
+**How we know:** This rests on River's own announcement. The efficiency, cost and benchmark figures are its claims. We read no independent test that confirms them.
 
 Sources:
-- [Google: Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-- [BleepingComputer: Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+- [River: Introducing River-1-Base: Beyond Frontier Efficiency](https://river.ai/river-1-base) (read in part)
 
-## 3. NIST deprecates P-256 and Ed25519, with a 2027 cutoff
+## 2. SpaceX launches Grok 5 beta, claims top engineering scores
 
-Elliptic curves smaller than 384 bits are deprecated now. They are disallowed after December 31, 2027, except for legacy use on already protected information.
+Grok 5 scored 94.8% on SpaceX's own rocket guidance and control test, the company says. Its older Grok 4.7 scored 33.1%.
 
-- The number: 384 bits (the curve size below which NIST now deprecates elliptic-curve cryptography)
+- The number: 94.8% (Grok 5's score on SpaceX's own rocket guidance, navigation and control test)
+- How sure: maker’s claim
+
+SpaceX Super Intelligence built the model for coding, engineering and knowledge work. It says Grok 5 beats every public model on SpaceX and Tesla engineering tests. Those tests draw on the companies' own problems, which may not resemble yours. Elsewhere the claim is smaller: in its Grok Bot assistant, user satisfaction only matches other leading models.
+
+**What to do:** Apply for the beta and test your own past tasks. After the beta, budget $2 per million input tokens and $6 output at standard rates, and three times that for long context (1M).
+
+**How we know:** This rests only on SpaceX's own launch post. We tested nothing and saw no outside confirmation of the scores. The fuller safety report is still to come.
+
+Sources:
+- [SpaceX Super Intelligence: Introducing Grok 5](https://spacexsi.com/news/grok-5) (read in part)
+
+## 3. Virginia declares state of emergency over escalating cyberattacks
+
+Governor Abigail Spanberger authorized up to $12 million for response and recovery and activated the National Guard. The order lasts 45 days from December 31.
+
+- The number: $12 million (the most Virginia can spend on response and recovery under the order)
 - How sure: high
 
-Elliptic curves help secure web traffic and sign software. NIST cites progress toward quantum computers and recent code-breaking advances disclosed by US frontier labs. It wants users on newer, quantum-resistant algorithms. RSA and larger curves get longer: they are deprecated after December 31, 2028, with a general ban planned after 2032. But the page does not describe the new research.
+Attacks on December 24 and 25 hit Virginia's social services systems and a vendor hosting its wildlife agency's website. Agencies can now skip normal purchasing rules to hire security help quickly. At least four other states declared similar emergencies in December, BleepingComputer reports. The order says AI speeds up attacks but gives no evidence it drove these ones.
 
-**What to do:** Search TLS and SSH key-exchange settings, certificates, keys and code for every curve under 384 bits, including P-256, Ed25519 and X25519. Plan moves to ML-KEM for key exchange and ML-DSA or SLH-DSA for signatures.
+**What to do:** The FBI says some attacks using ARTEX, an AI hacking tool, reached privileged access in under three hours. Make suspicious admin logins trigger an automatic lockout, so containment does not wait for a person.
 
-**How we know:** This rests on NIST's own page, last updated December 30, 2026. We have not seen the research it cites, and have no outside confirmation of it.
+**How we know:** This rests on the governor's signed order and a BleepingComputer report. Neither source says who attacked or what data was taken, or shows AI was used against Virginia.
 
 Sources:
-- [NIST: Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Governor of Virginia: Executive Order 27 (2026): Declaration of a State of Emergency Due to Escalating Cyber Threats](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf)
+- [BleepingComputer: Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
 
-## 4. Ladybird browser releases its alpha for Windows
+## 4. Zoho confirms data breach after hackers hijack employee accounts
 
-The test version now runs on three desktop systems: Windows, macOS and Linux. The Windows build, starting with version 2026.53.0, works only on x64 PCs.
+Zoho says 6 kinds of data, including passwords and card numbers, were not compromised. Names, contact details, invoices and contracts may have been exposed.
 
-- The number: 3 desktop systems (desktop operating systems the Ladybird alpha now runs on)
+- The number: 6 kinds of data (types of data Zoho says were not compromised)
+- How sure: company’s own account
+
+Zoho says attackers used social engineering, which means tricking people rather than breaking software. They took over employees' work accounts and reached a system holding records of customer dealings. The danger now is convincing fraud, because a fake bill can cite a real invoice. Zoho has not said how many customers are affected and is still investigating.
+
+**What to do:** If you use Zoho, tell whoever pays bills to confirm any payment request or bank change through a contact you already have, even when it quotes correct invoice details.
+
+**How we know:** This rests on a BleepingComputer report of Zoho's own disclosure. We did not read Zoho's notice. The report cites no outside confirmation of what was or was not taken.
+
+Sources:
+- [BleepingComputer: Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+
+## 5. Simeron releases small Marlin-4B, but Gemma 12B still outscores it
+
+Marlin-4B averaged 66.0% across six exams in its makers' tests, against 78.0% for Gemma 4 12B. Marlin used hidden reasoning; rivals had thinking switched off.
+
+- The number: 66.0% (Marlin-4B's average score across six exams, using hidden reasoning, as measured by its makers)
 - How sure: maker’s claim
 
-The project had planned Windows for much later, but moved it up after many requests. The build uses the same engine as on macOS and Linux, so web developers on Windows can now test their sites in it. The main caution comes from the team itself: it promises nothing on security and expects bugs the other versions lack.
+The post's title claimed a win over Gemma 12B. Simeron also claims to match Mistral's 24B Devstral, at 65.1%, but only Marlin got hidden reasoning. Marlin's appeal is size: 2.6 GB compressed, against 7.5 GB for Gemma. Simeron reports 114.9 tokens (word pieces) a second on an Apple M4 Max. But exam scores came from an uncompressed version.
 
-**What to do:** On an x64 Windows PC, open your site in Ladybird and report anything broken from inside the browser. Use test accounts only, and keep real passwords and daily browsing elsewhere.
+**What to do:** Try `ollama run hf.co/SimeronAI/Marlin-4B --hidethinking` on your own prompts. If you have 7.5 GB to spare, compare it with Gemma 4 12B. Judge the compressed file, not the published averages.
 
-**How we know:** This rests on a post by Andreas Kling on Ladybird's own site. We did not install the browser, and we have read no outside test of the Windows build.
-
-Sources:
-- [Ladybird: Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-
-## 5. Researchers say WhatsApp for Mac can log detailed relationship histories
-
-Symbolic Software found one analytics record with 198 fields about a single chat. It can note profile visits and unread messages, but not message text.
-
-- The number: 198 fields (fields in one WhatsApp analytics record about a single chat)
-- How sure: maker’s claim
-
-The firm took apart version 27.1.19. It says seven reports can share one monthly chat ID. It argues someone with access to a journalist's chat and call records could single out a source's chat, from a newly added contact and hours of calls. But it found no break in encryption, and did not see whether WhatsApp combines the reports.
-
-**What to do:** List every analytics event your app sends that carries a user, chat or session ID. Check what someone could learn by joining them, then drop the shared ID where you do not need it.
-
-**How we know:** This rests on Symbolic Software's own blog post. We read no reply from WhatsApp and no independent check. The firm could not confirm that some events reach WhatsApp's servers.
+**How we know:** This rests on the makers' GitHub page alone. We have not checked its raw logs. Compressed-file scores used 30-problem samples, too few to settle much. It cites no outside test.
 
 Sources:
-- [Symbolic Software: WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
-
-## Do today
-
-- Update Vim to 9.2.1608 or later. Terminal Vim before 9.2.1608 can run an attacker's commands when you open a crafted text file (CVE-2026-160591). Exploit code is public. Fixed in 9.2.1608; graphical Vim is not affected. ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/))
+- [GitHub (simeronAI): simeronAI/marlin: Parameter-free recurrent KV memory for looped language models](https://github.com/simeronAI/marlin)
 
 ## Also worth knowing
 
-- Developer David Bellamy published cache files he says show Claude Desktop sent plaintext chat titles and account IDs to fraud tracker Sift. Message text was not in the beacon. ([GitHub](https://github.com/DavidBellamy/claude-sift-beacon-evidence))
-- Sony's PlayStation privacy policy now says it may train AI on players' personal information, with no dedicated opt-out. It took effect September 29; notices came in late December. ([Notebookcheck](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html))
-- The Inception extortion gang leaked stolen Vail Resorts data. Have I Been Pwned found 8.9 million unique email addresses, plus names, birth dates and partial credit card details. ([BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/))
-- Epoch AI estimates Nvidia's AI chips used 6–9% of the world's EUV chipmaking capacity in 2026, up from about 1% in 2023. ([Epoch AI](https://epoch.ai/data-insights/nvidia-euv-capacity-share))
+- Nearly 300 people paid £17 each for a Sri Lankan influencer's class on profiting from racist AI videos aimed at British Facebook users, The Times found. ([Tamil Guardian](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite))
 
 ## What AI costs
 
-Lowest listed price for a million tokens of output, in US dollars. A token is about three quarters of a word. Source: OpenRouter, fetched 2026-12-31T16:54:17.436Z.
+Lowest listed price for a million tokens of output, in US dollars. A token is about three quarters of a word. Source: OpenRouter, fetched 2027-01-01T13:07:55.727Z.
 
-| Model | Today | December 30 |
+| Model | Today | December 31 |
 |---|---|---|
 | Claude Fable 5.2 | $40 | $40 |
 | GPT-6.3 Astra | $40 | $40 |
@@ -106,4 +99,4 @@ Lowest listed price for a million tokens of output, in US dollars. A token is ab
 | Gemini Helium | $7.50 | $7.50 |
 | DeepSeek V4 Pro | $1.74 | $1.74 |
 | GPT-6 Luna | $0.50 | $0.50 |
-| DeepSeek V4.1 Flash | $0.08 | $0.10 |
+| DeepSeek V4.1 Flash | $0.10 | $0.08 |
