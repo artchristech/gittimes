@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2027-01-01T13:25:31.370Z",
+  "syncedAt": "2027-01-02T11:57:43.205Z",
   "source": "openrouter",
   "stats": {
     "total": 12,
     "matched": 12,
     "missed": 0,
-    "catalog": 462,
+    "catalog": 464,
     "bannerSlots": 7
   },
   "models": [
@@ -407,7 +407,7 @@
       "input": 1.5,
       "output": 7.5,
       "context_length": 262144,
-      "cache_read_price": null,
+      "cache_read_price": 0.15,
       "max_completion_tokens": 209715,
       "modality": "text+image+file->text",
       "input_modalities": [
@@ -4779,7 +4779,7 @@
       "context_length": 262144,
       "input": 1.5,
       "output": 7.5,
-      "cache_read_price": null,
+      "cache_read_price": 0.15,
       "max_completion_tokens": 209715,
       "modality": "text+image+file->text",
       "input_modalities": [
@@ -4933,42 +4933,6 @@
       "created": 1765389775,
       "description": "GPT-5.2 is the latest frontier-grade model in the GPT-5 series, offering stronger agentic and long context perfomance compared to GPT-5.1. It uses adaptive reas",
       "hugging_face_id": null
-    },
-    {
-      "id": "z-ai/glm-5.1",
-      "name": "Z.ai: GLM 5.1",
-      "context_length": 204800,
-      "input": 1.95,
-      "output": 6.2,
-      "cache_read_price": 0.312,
-      "max_completion_tokens": 65535,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1775578025,
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minu",
-      "hugging_face_id": "zai-org/GLM-5.1"
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -7111,7 +7075,7 @@
       "context_length": 262144,
       "input": 0.75,
       "output": 3.75,
-      "cache_read_price": null,
+      "cache_read_price": 0.075,
       "max_completion_tokens": 209715,
       "modality": "text+image+file->text",
       "input_modalities": [
@@ -7138,6 +7102,42 @@
       "created": 1777570439,
       "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic ",
       "hugging_face_id": "mistralai/Mistral-Medium-3.5-128B"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "context_length": 204800,
+      "input": 1.19,
+      "output": 3.74,
+      "cache_read_price": 0.6,
+      "max_completion_tokens": 131072,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1775578025,
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minu",
+      "hugging_face_id": "zai-org/GLM-5.1"
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -7753,6 +7753,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -7769,11 +7770,36 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context w",
       "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro"
+    },
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "context_length": 1048576,
+      "input": 0.5,
+      "output": 2.5,
+      "cache_read_price": 0.049999999999999996,
+      "max_completion_tokens": 131072,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "max_tokens",
+        "seed",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "created": 1798811598,
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer qu",
+      "hugging_face_id": "riverai-org/River-1-Base"
     },
     {
       "id": "radixark/daisyrose-27b",
@@ -9284,7 +9310,7 @@
       "context_length": 262144,
       "input": 0.5,
       "output": 1.5,
-      "cache_read_price": null,
+      "cache_read_price": 0.049999999999999996,
       "max_completion_tokens": 209715,
       "modality": "text+image+file->text",
       "input_modalities": [
@@ -12093,6 +12119,34 @@
       "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct"
     },
     {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "context_length": 262144,
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read_price": null,
+      "max_completion_tokens": 235929,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "max_tokens",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "created": 1753972379,
+      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code genera",
+      "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+    },
+    {
       "id": "cohere/command-r-08-2024",
       "name": "Cohere: Command R (08-2024)",
       "context_length": 128000,
@@ -12196,6 +12250,47 @@
       "created": 1721260800,
       "description": "GPT-4o mini is OpenAI's newest model after [GPT-4 Omni](/models/openai/gpt-4o), supporting both text and image inputs with text outputs. As their most advanced ",
       "hugging_face_id": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "context_length": 1048576,
+      "input": 0.13,
+      "output": 0.59,
+      "cache_read_price": 0.002,
+      "max_completion_tokens": 943718,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1789021285,
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activ",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash"
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -12723,6 +12818,41 @@
       "created": 1745878604,
       "description": "Qwen3, the latest generation in the Qwen large language model series, features both dense and mixture-of-experts (MoE) architectures to excel in reasoning, mult",
       "hugging_face_id": "Qwen/Qwen3-30B-A3B"
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "context_length": 1048576,
+      "input": 0.16799999999999998,
+      "output": 0.48,
+      "cache_read_price": 0.02,
+      "max_completion_tokens": 262144,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1797522689,
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offer",
+      "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -13375,7 +13505,7 @@
       "input": 0.07,
       "output": 0.35,
       "cache_read_price": 0.002,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "modality": "text+image+file+audio+video->text",
       "input_modalities": [
         "text",
@@ -13808,34 +13938,6 @@
       "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL"
     },
     {
-      "id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "context_length": 262144,
-      "input": 0.07,
-      "output": 0.28,
-      "cache_read_price": null,
-      "max_completion_tokens": 235929,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "created": 1753972379,
-      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code genera",
-      "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
-    },
-    {
       "id": "qwen/qwen3-32b",
       "name": "Qwen: Qwen3 32B",
       "context_length": 131072,
@@ -14116,8 +14218,8 @@
       "hugging_face_id": "zai-org/GLM-5.3-Flash"
     },
     {
-      "id": "mistralai/mistral-5-flash",
-      "name": "Mistral: Mistral 5 Flash",
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
       "context_length": 1048576,
       "input": 0.08399999999999999,
       "output": 0.24,
@@ -14147,8 +14249,8 @@
         "top_p"
       ],
       "created": 1797522689,
-      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offer",
-      "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency",
+      "hugging_face_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -14186,47 +14288,6 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle laye",
       "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "context_length": 1048576,
-      "input": 0.049999999999999996,
-      "output": 0.24,
-      "cache_read_price": 0.024,
-      "max_completion_tokens": 943718,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1789021285,
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activ",
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash"
     },
     {
       "id": "qwen/qwen3-14b",
@@ -14397,6 +14458,34 @@
       "created": 1794009477,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prom",
       "hugging_face_id": "LiquidAI/LFM3-1.7B"
+    },
+    {
+      "id": "upstage/solar-mini4",
+      "name": "Upstage: Solar Mini 4",
+      "context_length": 524288,
+      "input": 0.049999999999999996,
+      "output": 0.19999999999999998,
+      "cache_read_price": 0.005,
+      "max_completion_tokens": 131072,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "top_p"
+      ],
+      "created": 1790160358,
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is ",
+      "hugging_face_id": null
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -15245,6 +15334,47 @@
       "hugging_face_id": "tencent/Hy4.1-flash"
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "context_length": 262144,
+      "input": 0.083,
+      "output": 0.14,
+      "cache_read_price": 0.041999999999999996,
+      "max_completion_tokens": 16384,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1775148486,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, c",
+      "hugging_face_id": "google/gemma-4-31B-it"
+    },
+    {
       "id": "amazon/nova-micro-v1",
       "name": "Amazon: Nova Micro 1.0",
       "context_length": 128000,
@@ -15498,41 +15628,6 @@
       "hugging_face_id": "google/gemma-4-26B-A4B-it"
     },
     {
-      "id": "mistralai/mistral-5-nano",
-      "name": "Mistral: Mistral 5 Nano",
-      "context_length": 1048576,
-      "input": 0.041999999999999996,
-      "output": 0.12,
-      "cache_read_price": 0.005,
-      "max_completion_tokens": 262144,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "tool_choice",
-        "tools",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1797522689,
-      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency",
-      "hugging_face_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
       "id": "upstage/solar-mini-4-5",
       "name": "Upstage: Solar Mini 4.5",
       "context_length": 524288,
@@ -15775,47 +15870,6 @@
       "hugging_face_id": "thinkingmachines/Inkling-2-Mini"
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "context_length": 262144,
-      "input": 0.059,
-      "output": 0.098,
-      "cache_read_price": 0.029,
-      "max_completion_tokens": 16384,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_completion_tokens",
-        "max_tokens",
-        "min_p",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1775148486,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, c",
-      "hugging_face_id": "google/gemma-4-31B-it"
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "context_length": 32768,
@@ -15845,6 +15899,41 @@
       "created": 1738255409,
       "description": "Mistral Small 3 is a 24B-parameter language model optimized for low-latency performance across common AI tasks. Released under the Apache 2.0 license, it featur",
       "hugging_face_id": "mistralai/Mistral-Small-24B-Instruct-2501"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "context_length": 131072,
+      "input": 0.049999999999999996,
+      "output": 0.08,
+      "cache_read_price": 0.024999999999999998,
+      "max_completion_tokens": 117964,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "supported_parameters": [
+        "frequency_penalty",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "created": 1721692800,
+      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated s",
+      "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct"
     },
     {
       "id": "mistralai/ministral-8b-2512:batch",
@@ -15981,41 +16070,6 @@
       "created": 1723507200,
       "description": "Lunaris 8B is a versatile generalist and roleplaying model based on Llama 3. It's a strategic merge of multiple models, designed to balance creativity with impr",
       "hugging_face_id": "Sao10K/L3-8B-Lunaris-v1"
-    },
-    {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "context_length": 131072,
-      "input": 0.02,
-      "output": 0.04,
-      "cache_read_price": null,
-      "max_completion_tokens": 16384,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "created": 1721692800,
-      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated s",
-      "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct"
     },
     {
       "id": "mistralai/mistral-nemo",
